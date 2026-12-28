@@ -96,7 +96,7 @@ class PublicSurfaceTests(unittest.TestCase):
                 if name in {"LICENSE-CONTENT"} or os.path.splitext(name)[1].lower() in {".png", ".jpg", ".jpeg", ".webp", ".gif"}:
                     continue
                 rel = os.path.relpath(os.path.join(root, name), ROOT)
-                if rel.split(os.sep)[0] == "tests":
+                if rel.split(os.sep)[0] in {"tests", ".git", "__pycache__"}:
                     continue
                 path = os.path.join(root, name)
                 text = read(path)

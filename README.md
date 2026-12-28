@@ -5,7 +5,8 @@
 [English](README.md) · [Italiano](README.it.md)
 
 > **Status:** v1.0.0 — 28 December 2026.  
-> **Interactive tool:** [AICO Board AI Readiness Quick Scan](https://sp-aico.github.io/aico-governance-toolkit/)
+> **Interactive tool:** [AICO Board AI Readiness Quick Scan](https://sp-aico.github.io/aico-governance-toolkit/)  
+> **Mirror:** [Hugging Face static Space](https://huggingface.co/spaces/AICOSP/aico-governance-toolkit)
 
 ## What this is
 

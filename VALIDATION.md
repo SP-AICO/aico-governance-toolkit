@@ -20,7 +20,7 @@ Checks include:
 - required UI strings exist in English and Italian;
 - the disclaimer says it is not legal advice or certification;
 - no remote scripts, remote styles, analytics or trackers in the browser tool;
-- no internal paths, credentials or tokens in the public files;
+- no internal paths, credentials or secret material in the public files;
 - all required templates, examples and documents exist;
 - CSV/JSON templates contain the required fields;
 - example files are marked as synthetic.
@@ -52,7 +52,7 @@ Checked 2026-12-28:
 
 - The tool sends no data and has no login, cookies or analytics.
 - Examples are synthetic; no client, personal or confidential data.
-- The repository contains no internal TAI/BOARD material, tokens or credentials.
+- The repository contains no internal material, credentials or secret material.
 - The toolkit is not affiliated with or endorsed by NIST, OWASP, the European Union or any other body.
 
 ## Limitations
