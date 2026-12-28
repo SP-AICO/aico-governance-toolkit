@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AICO Board AI Readiness Quick Scan</title>
+  <meta name="description" content="A free, bilingual 10-question self-assessment for boards and executive teams. No login, no analytics, no data sent.">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://sp-aico.github.io/aico-governance-toolkit/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">AICO Open Governance Toolkit</p>
+      <h1 id="page-title">Board AI Readiness Quick Scan</h1>
+      <p class="lead" id="page-subtitle"></p>
+      <div class="lang-switch" role="group" aria-labelledby="lang-label">
+        <span id="lang-label" class="lang-label"></span>
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="it" aria-pressed="false">Italiano</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="notice" aria-labelledby="notice-title">
+      <h2 id="notice-title" class="visually-hidden">Important information</h2>
+      <p id="disclaimer"></p>
+      <p id="privacy" class="privacy"></p>
+    </section>
+
+    <p id="progress" class="progress" aria-live="polite"></p>
+
+    <form id="scan-form" novalidate>
+      <div id="questions"></div>
+      <div class="actions">
+        <button type="reset" id="reset-btn" class="btn btn-secondary"></button>
+        <button type="button" id="print-btn" class="btn btn-secondary"></button>
+      </div>
+    </form>
+
+    <noscript>
+      <p class="notice">This tool needs JavaScript to calculate the score. The questions and templates are available in the repository.</p>
+    </noscript>
+
+    <section id="results" class="results" aria-live="polite" hidden>
+      <h2 id="results-title"></h2>
+      <div class="score-card">
+        <div>
+          <p class="score-label" id="score-label"></p>
+          <p class="score-value"><strong id="score-value">0</strong> <span id="score-total"></span></p>
+        </div>
+        <div class="band">
+          <p class="band-name" id="band-name"></p>
+          <p class="band-summary" id="band-summary"></p>
+        </div>
+      </div>
+      <div id="dimensions"></div>
+      <div class="actions">
+        <h3 id="actions-title"></h3>
+        <div id="actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-text"></p>
+      <p class="footer-links">
+        <a id="repo-link" href="https://github.com/SP-AICO/aico-governance-toolkit" rel="noopener">GitHub</a>
+        <span aria-hidden="true"> · </span>
+        <a id="sources-link" href="sources.html">Sources and method</a>
+        <span aria-hidden="true"> · </span>
+        <a id="advisor-link" href="https://www.swisspresence.com/advisor/" rel="noopener">Swisspresence</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

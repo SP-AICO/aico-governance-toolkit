@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "note": "Synthetic examples only; not real deployments.",
+  "use_cases": [
+    {
+      "use_case_id": "UC-001",
+      "title": "Customer email triage (synthetic)",
+      "business_owner": "Head of Client Service",
+      "technical_owner": "IT Applications",
+      "status": "pilot",
+      "purpose": "Route incoming email and draft replies",
+      "ai_type": "generative",
+      "model_or_vendor": "Example LLM vendor",
+      "data_sources": "Shared mailbox and policy library",
+      "sensitive_data": "yes - personal data",
+      "risk_level": "medium",
+      "human_oversight": "Agent proposes; human approves",
+      "go_live_date": "2027-01-15",
+      "next_review": "2027-03-15",
+      "notes": "Synthetic example - not a real deployment"
+    },
+    {
+      "use_case_id": "UC-002",
+      "title": "Invoice exception assistant (synthetic)",
+      "business_owner": "Finance Operations Lead",
+      "technical_owner": "Finance Systems",
+      "status": "discovery",
+      "purpose": "Identify exceptions in invoice intake",
+      "ai_type": "predictive",
+      "model_or_vendor": "Example OCR vendor",
+      "data_sources": "Invoice scan queue",
+      "sensitive_data": "yes - financial data",
+      "risk_level": "medium",
+      "human_oversight": "Agent flags; human decides",
+      "go_live_date": "2027-04-01",
+      "next_review": "2027-06-01",
+      "notes": "Synthetic example - not a real deployment"
+    }
+  ]
+}

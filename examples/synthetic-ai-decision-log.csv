@@ -1,0 +1,3 @@
+decision_id,date,use_case_id,decision,decision_maker,rationale,evidence,conditions,next_review,notes
+D-001,2026-12-01,UC-001,Approve a limited pilot,AI Steering Committee,The use case has a clear owner and a human approval step,Example test results and oversight card v0.3,Human approval required for all outbound replies; logging enabled,2027-01-15,Synthetic example - not a real decision
+D-002,2026-12-01,UC-002,Keep in discovery,AI Steering Committee,The exception taxonomy is not yet stable,Example workshop notes,Revisit after a data-flow review,2027-02-01,Synthetic example - not a real decision

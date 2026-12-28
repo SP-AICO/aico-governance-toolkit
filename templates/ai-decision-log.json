@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "decisions": [
+    {
+      "decision_id": "D-000",
+      "date": "",
+      "use_case_id": "UC-000",
+      "decision": "",
+      "decision_maker": "",
+      "rationale": "",
+      "evidence": "",
+      "conditions": "",
+      "next_review": "",
+      "notes": ""
+    }
+  ]
+}

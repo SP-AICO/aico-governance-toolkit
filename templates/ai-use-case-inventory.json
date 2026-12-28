@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "use_cases": [
+    {
+      "use_case_id": "UC-000",
+      "title": "",
+      "business_owner": "",
+      "technical_owner": "",
+      "status": "discovery",
+      "purpose": "",
+      "ai_type": "generative",
+      "model_or_vendor": "",
+      "data_sources": "",
+      "sensitive_data": "unknown",
+      "risk_level": "unclassified",
+      "human_oversight": "",
+      "go_live_date": "",
+      "next_review": "",
+      "notes": ""
+    }
+  ]
+}
