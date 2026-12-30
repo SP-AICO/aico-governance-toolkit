@@ -8,6 +8,8 @@
 > **Strumento interattivo:** [Quick Scan di prontezza AI per il board](https://sp-aico.github.io/aico-governance-toolkit/)  
 > **Mirror:** [Hugging Face static Space](https://huggingface.co/spaces/AICOSP/aico-governance-toolkit)
 
+**Guida per board:** [Board AI Readiness: toolkit aperto e gratuito](https://www.swisspresence.com/board-ai-readiness-toolkit/)
+
 ## Che cos'è
 
 Un piccolo toolkit "clean-room" per aiutare un board o un team executive ad avviare una discussione strutturata sulla governance AI:

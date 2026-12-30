@@ -8,6 +8,8 @@
 > **Interactive tool:** [AICO Board AI Readiness Quick Scan](https://sp-aico.github.io/aico-governance-toolkit/)  
 > **Mirror:** [Hugging Face static Space](https://huggingface.co/spaces/AICOSP/aico-governance-toolkit)
 
+**Guide for boards:** [Board AI Readiness: Free Open Toolkit](https://www.swisspresence.com/board-ai-readiness-toolkit/)
+
 ## What this is
 
 A small, clean-room toolkit to help a board or executive team start a structured AI governance conversation:
